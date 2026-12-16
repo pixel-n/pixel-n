@@ -8,7 +8,6 @@ Currently working at DeFa by InvoiceMate, contributing to full-stack application
 
 Technical Skills:
 
-Frontend Development
 - React.js
 - JavaScript
 - HTML5 & CSS3
@@ -21,6 +20,7 @@ Tools & Technologies
 - Firebase
 - Git & GitHub
 - Vite
+
 - 
 Professional Experience
 Full-Stack Developer | DeFa by InvoiceMate
