@@ -21,8 +21,5 @@ Tools & Technologies
 - Git & GitHub
 - Vite
 
-Professional Experience
-Full-Stack Developer | DeFa by InvoiceMate
-
 Contributing to frontend and backend development, including application features, API integrations, database operations, and ongoing application improvements.
 
