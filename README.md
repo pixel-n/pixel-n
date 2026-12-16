@@ -4,7 +4,7 @@ I'm a Full-Stack Developer focused on building modern, functional, and reliable 
 
 My work involves developing responsive interfaces, building backend functionality, integrating REST APIs, and working with databases. I enjoy understanding problems beyond the surface, finding practical solutions, and continuously improving the way I write and structure code.
 
-Currently working at DeFa by InvoiceMate, contributing to full-stack application development and collaborating on real-world software projects.
+Currently working at DeFa by InvoiceMate, contributing to full-stack application development.
 
 Technical Skills:
 
@@ -21,7 +21,6 @@ Tools & Technologies
 - Git & GitHub
 - Vite
 
-- 
 Professional Experience
 Full-Stack Developer | DeFa by InvoiceMate
 
